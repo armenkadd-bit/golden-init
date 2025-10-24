@@ -10,3 +10,6 @@ Golden Initialization — метод инициализации нейросет
 |------------|----------------|--------------|------------|
 | MNIST      | 90.77%         | 92.01%       | **+1.24%** |
 | CIFAR-10   | 38.20%         | 39.60%       | **+1.40%** |
+
+```bash
+pip install git+https://github.com/armenkadd-bit/golden-init.git
